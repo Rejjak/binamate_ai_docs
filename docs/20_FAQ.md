@@ -65,7 +65,7 @@ Use:
 Settings → Change Password → Password Hint
 ```
 
-or contact the developer.
+or contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -431,7 +431,7 @@ and enter the license key.
 Restrictions apply:
 
 - Invoice printing disabled.
-- Maximum 50 customers.
+- Maximum 50 sales.
 
 ---
 
@@ -451,36 +451,12 @@ Licenses are intended for one system at a time.
 
 ---
 
-### Which plan includes warranty?
+### How do I get or renew a license?
 
-Lifetime Plan.
-
-Warranty:
+Contact Torbeon support:
 
 ```
-1 Year
-```
-
----
-
-### What are the subscription plans?
-
-Monthly:
-
-```
-₹245/month
-```
-
-Semi-Annual:
-
-```
-₹990 for 6 months
-```
-
-Lifetime:
-
-```
-₹4,990
+support@torbeon.com
 ```
 
 ---

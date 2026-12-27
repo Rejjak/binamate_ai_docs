@@ -399,23 +399,14 @@ Controls:
 
 - Activation
 - Renewal
-- Subscription plans
 
 ---
 
-# Subscription Plans
+# Getting A License
 
-Monthly:
+To purchase or renew a license, contact Torbeon support:
 
-₹245/month
-
-Semi-Annual:
-
-₹990 / 6 months
-
-Lifetime:
-
-₹4990
+support@torbeon.com
 
 ---
 
@@ -424,7 +415,7 @@ Lifetime:
 Expired license:
 
 - Invoice printing disabled.
-- Customer limit = 50.
+- Sales limit = 50.
 
 ---
 

@@ -1,7 +1,7 @@
 # Contact Information
 
-For any questions or concerns regarding Binamate, please contact:
+For any questions or concerns regarding Binamate, including licences, renewals and support, please contact Torbeon support:
 
-**Developer:** Rejjak Ali
+**Email:** support@torbeon.com
 
 We are happy to assist you with licensing and product-related inquiries.

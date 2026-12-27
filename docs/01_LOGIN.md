@@ -118,7 +118,7 @@ Cause:
 Solution:
 
 - Restore the database from backup.
-- Contact the developer if necessary.
+- Contact Torbeon support (support@torbeon.com) if necessary.
 
 ---
 

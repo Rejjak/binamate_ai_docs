@@ -371,7 +371,7 @@ Topic not present in the knowledge base.
 
 ### Solution
 
-Contact the developer.
+Contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -431,4 +431,4 @@ Invoice customization must be done through Settings.
 
 No.
 
-AI assists users but does not replace the developer.
+AI assists users but does not replace Torbeon support.

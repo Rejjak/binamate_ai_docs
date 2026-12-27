@@ -37,7 +37,7 @@ Meaning:
 
 - All features are available.
 - Invoice printing is enabled.
-- No customer limitations apply.
+- No sales limit applies.
 
 ---
 
@@ -51,8 +51,8 @@ Activation Status : Not Activated
 
 Meaning:
 
-- Restrictions may apply.
-- Some premium features may not be available.
+- Invoice printing and sales are limited to 50 sales.
+- Premium invoice templates and customisation are not available.
 
 ---
 
@@ -61,7 +61,7 @@ Meaning:
 Meaning:
 
 - Invoice printing is disabled.
-- Customer limits are enforced.
+- Sales limit is enforced.
 - License renewal is required.
 
 ---
@@ -157,31 +157,33 @@ Renewal restores:
 
 ## Description
 
-When the license expires:
+Without an active license (not activated or expired), invoice printing is available only until the shop reaches 50 sales.
 
-Invoice printing becomes unavailable.
+After that, invoice printing becomes unavailable.
 
 ---
 
 ## Example
 
-Users may still view invoices, but printing is disabled until renewal.
+Once the limit is reached, users may still view invoices on screen, but printing is disabled until the application is activated or the license is renewed.
 
 ---
 
-# Customer Limitation
+# Sales Limitation
 
 ## Description
 
-Expired licenses restrict customer capacity.
+Without an active license (not activated or expired), the number of sales is limited.
 
-Maximum customer limit:
+Maximum sales without a license:
 
 ```
-50 Customers
+50 Sales
 ```
 
-Users cannot add additional customers until the license is renewed.
+Once the shop has 50 sales recorded, users cannot create new sales until the application is activated or the license is renewed.
+
+The limit counts every sale ever created. Deleting sales from Sales History does not reset it.
 
 ---
 
@@ -208,55 +210,12 @@ Using the same license on multiple systems simultaneously is not supported.
 
 ---
 
-# Warranty
+# How To Get A License
 
-## Lifetime License
-
-Lifetime license holders receive:
+To purchase or renew a license, contact Torbeon support:
 
 ```
-1 Year Warranty
-```
-
----
-
-## Subscription Plans
-
-Warranty terms do not apply to:
-
-- Monthly Plan
-- Semi-Annual Plan
-
----
-
-# Subscription Plans
-
-### Monthly Plan
-
-Price:
-
-```
-₹245 Per Month
-```
-
----
-
-### Semi-Annual Plan
-
-Price:
-
-```
-₹990 For 6 Months
-```
-
----
-
-### Lifetime Plan
-
-Price:
-
-```
-₹4,990 One-Time Payment
+support@torbeon.com
 ```
 
 ---
@@ -308,7 +267,7 @@ Invalid license key.
 
 ### Solution
 
-Verify the key and contact the developer.
+Verify the key and contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -324,11 +283,11 @@ Renew the license.
 
 ---
 
-## Unable To Add Customers
+## Unable To Create New Sales
 
 ### Cause
 
-Customer limit reached due to license expiration.
+Sales limit reached because the application is not activated or the license has expired.
 
 ### Solution
 
@@ -398,12 +357,12 @@ Renew the license to restore printing.
 
 ---
 
-## How many customers can I add after expiration?
+## How many sales can I make without a license?
 
 Maximum:
 
 ```
-50 Customers
+50 Sales
 ```
 
 ---
@@ -416,12 +375,12 @@ Licenses are intended for one system at a time.
 
 ---
 
-## Which plan includes warranty?
+## How do I get or renew a license?
 
-Only the Lifetime Plan includes:
+Contact Torbeon support:
 
 ```
-1 Year Warranty
+support@torbeon.com
 ```
 
 ---

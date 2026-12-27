@@ -26,7 +26,7 @@ Most issues can be solved without reinstalling the application.
 2. Check Caps Lock.
 3. Use the Password Hint.
 4. Restart Binamate.
-5. Contact the developer if the issue persists.
+5. Contact Torbeon support (support@torbeon.com) if the issue persists.
 
 ---
 
@@ -36,7 +36,7 @@ Most issues can be solved without reinstalling the application.
 
 1. Use Password Hint.
 2. Verify previous passwords.
-3. Contact the developer if recovery is not possible.
+3. Contact Torbeon support (support@torbeon.com) if recovery is not possible.
 
 ---
 
@@ -353,7 +353,7 @@ Invalid key.
 
 ### Solution
 
-Contact the developer.
+Contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -377,19 +377,19 @@ Renew the license.
 
 ---
 
-## Unable To Add More Customers
+## Unable To Create More Sales
 
 ### Cause
 
-Customer limit reached.
+Sales limit reached without an active license.
 
 ### Solution
 
-Renew the license.
+Activate or renew the license.
 
-Maximum allowed after expiration:
+Maximum allowed without a license:
 
-50 customers.
+50 sales.
 
 ---
 

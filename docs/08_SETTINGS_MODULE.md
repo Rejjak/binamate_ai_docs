@@ -520,7 +520,7 @@ Invalid license key.
 
 ### Solution
 
-Contact developer.
+Contact Torbeon support (support@torbeon.com).
 
 ---
 

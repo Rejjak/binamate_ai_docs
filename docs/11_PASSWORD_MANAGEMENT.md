@@ -291,7 +291,7 @@ Password cannot be remembered.
 
 Use the Password Hint.
 
-If recovery is not possible, contact the developer.
+If recovery is not possible, contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -364,7 +364,7 @@ The current password is needed for verification.
 
 Use the Password Hint.
 
-If that fails, contact the developer.
+If that fails, contact Torbeon support (support@torbeon.com).
 
 ---
 

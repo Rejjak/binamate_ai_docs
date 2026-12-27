@@ -116,6 +116,76 @@ The Bottom Banner helps:
 
 ---
 
+# Invoice Designer
+
+## Description
+
+The Invoice Designer lets users choose an invoice template and customise it, with a live preview of exactly how the printed invoice will look.
+
+Open it from:
+
+```
+Settings → Invoice Settings → Open Invoice Designer
+```
+
+---
+
+## Templates
+
+- Classic: the original Binamate invoice. It uses the app theme colour (Navy, Pink or Teal; a dark navy in Dark mode), including its corner designs. Its layout cannot be customised; only the watermark and footer can be turned on or off.
+- Modern: coloured header band and bold totals box.
+- Minimal: clean black and white layout that saves ink.
+- Wave: flowing wave artwork across the header and footer.
+- Elegant: framed page with ornamental corner flourishes and a decorative divider, serif headings.
+- Mosaic: geometric band of triangles in shades of the accent colour.
+- Corporate: striped side band and a round seal showing the shop's initials (replaced by the logo if one is uploaded).
+- Mandala: rangoli-style mandala artwork at the top corners, a mandala divider beside the title and dotted borders.
+- Botanical: leafy vine artwork curling across the top and bottom corners, with soft rounded panels.
+- Ribbon: a diagonal corner ribbon carrying the invoice title, a notched ribbon banner with the address, and a ribbon-shaped total.
+- Blueprint: a graph-paper grid header and footer, technical dimension lines and dashed boxes.
+- Peacock: a fan of peacock feathers with layered eyes at the top corner, a smaller fan at the bottom and a feather beside the title.
+- Watercolor: soft overlapping colour washes with paint speckles behind the header and at the bottom corner.
+- Art Deco: a sunburst fan above the shop name, stepped corners framing the page, double rules and an angled total panel. Looks best in gold.
+- Thermal 80mm: narrow receipt for POS / thermal printers.
+
+---
+
+## Customisation Options
+
+These options apply to every template except Classic. The decorative artwork in all premium templates follows the chosen accent colour.
+
+- Accent colour
+- Font
+- Paper size (A4 or A5; Thermal always uses an 80mm roll)
+- Invoice title (for example "Invoice", "Tax Invoice" or "Bill")
+- Shop logo
+- Show or hide: proprietor name, watermark, serial number column, amount in words, signature, footer contact
+- Footer note (for example "Goods once sold will not be taken back.")
+
+---
+
+## Preview
+
+The preview uses the shop's latest bill, or sample data if there are no sales yet. It updates instantly as options change.
+
+---
+
+## Licence
+
+The Classic template is available to everyone. The other templates require an activated licence.
+
+Without a licence, users can still open every template in the designer, customise it and save the changes, but they cannot put a premium template into use. Classic stays in use and all invoices print with it. The template marked "In use" in the designer is the one bills print with.
+
+To get a licence, contact Torbeon support at support@torbeon.com.
+
+---
+
+## Which Template Is Used For Printing
+
+Every bill prints with the template saved in the Invoice Designer (marked "In use"). There is no option to choose a different template on the print screen.
+
+---
+
 # How To Configure Invoice Settings
 
 ### Step 1
@@ -133,23 +203,25 @@ Settings
 Select:
 
 ```
-Invoice Settings
+Invoice Settings → Open Invoice Designer
 ```
 
 ---
 
 ### Step 3
 
-Configure:
+Choose a template and configure:
 
+- Colour, font, paper size, title and logo
 - Watermark
-- Bottom Banner
+- Bottom Banner (footer contact)
+- Footer note
 
 ---
 
 ### Step 4
 
-Save changes.
+Click "Save design".
 
 ---
 
@@ -358,9 +430,9 @@ Simply clear the watermark field.
 
 ## Does changing settings affect old invoices?
 
-No.
+The saved design is used whenever an invoice is printed, including reprints of old bills from Sales History.
 
-Changes only apply to future invoices.
+The items, prices and totals of old invoices never change.
 
 ---
 
@@ -368,7 +440,7 @@ Changes only apply to future invoices.
 
 Yes.
 
-The Bottom Banner can contain any text.
+Add a Footer note in the Invoice Designer. It can contain any text, such as return policy or thank-you messages.
 
 ---
 
