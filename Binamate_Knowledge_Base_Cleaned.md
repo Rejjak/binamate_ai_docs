@@ -1450,7 +1450,7 @@ Restores data from a backup.
 
 * Verify the license key.
 * Ensure internet connection is available.
-* Contact the developer.
+* Contact Torbeon support (support@torbeon.com).
 
 ---
 
@@ -1969,85 +1969,73 @@ Renewing the license restores full functionality.
 
 ---
 
-# 14. Subscription Plans
+# 14. Getting A License
 
-Binamate offers multiple subscription options.
+Binamate does not publish subscription plans or prices.
 
----
+To purchase or renew a license, contact Torbeon support:
 
-## Monthly Plan
-
-Price:
-
-```text id="9h5du3"
-₹245 per month
+```text
+support@torbeon.com
 ```
 
-Suitable for short-term usage.
-
 ---
 
-## Semi-Annual Plan
+## Invoice Templates
 
-Price:
+The Classic invoice template is available to everyone. All other invoice templates (Modern, Minimal, Wave, Elegant, Mosaic, Corporate, Mandala, Botanical, Ribbon, Blueprint, Peacock, Watercolor, Art Deco and Thermal 80mm) require an active license.
 
-```text id="wq8k3f"
-₹990 for 6 months
-```
-
-Provides lower cost compared to monthly billing.
-
----
-
-## Lifetime Plan
-
-Price:
-
-```text id="m7cvn1"
-₹4,990 (One-Time Payment)
-```
-
-Provides permanent access.
-
----
-
-# Warranty
-
-Lifetime license holders receive:
-
-### 1-Year Warranty
-
-Other subscription plans do not include warranty benefits.
+Without a license, templates can be customised and saved in the Invoice Designer, but bills print with the Classic template.
 
 ---
 
 # 15. License Restrictions
 
-When a license expires, certain limitations are enforced.
+Without an active license (not activated or expired), certain limitations are enforced.
+
+---
+
+## Sales Limit
+
+A maximum of:
+
+```text
+50 Sales
+```
+
+can be created. The limit counts every sale ever created; deleting sales does not reset it.
 
 ---
 
 ## Invoice Printing Restriction
 
-Printing invoices becomes unavailable.
+Invoice printing is available only until the shop reaches 50 sales.
 
 ---
 
-## Customer Limit Restriction
+## Invoice Template Restriction
 
-Users cannot add more than:
-
-```text id="8btx0g"
-50 Customers
-```
-
-until the license is renewed.
+Only the Classic invoice template can be used for printing.
 
 ---
 
-## Feature Access Restriction
+# Frequently Asked Questions
 
-Certain premium functions may be disabled.
+---
+
+## Q: Why can't invoices be printed?
+
+### Answer
+
+Without an active license, invoice printing stops once the shop reaches 50 sales. Activate or renew the license to continue printing.
+
+---
+
+## Q: Why can't I create new sales?
+
+### Answer
+
+Without an active license, a maximum of 50 sales can be created.
 
 ---
 
@@ -2229,7 +2217,6 @@ These modules interact with:
 These modules control:
 
 * Licensing
-* Subscription plans
 * Restrictions
 * Updates
 * Data storage
@@ -2338,7 +2325,7 @@ License activation was unsuccessful.
 
 * Verify the license key.
 * Ensure internet connectivity.
-* Contact the developer if necessary.
+* Contact Torbeon support (support@torbeon.com) if necessary.
 
 ---
 
@@ -2386,11 +2373,11 @@ Inventory quantity has reached zero.
 
 ---
 
-## Customer Limit Reached
+## Sales Limit Reached
 
 ### Meaning
 
-Maximum customer capacity has been reached.
+The 50-sale limit for unlicensed copies has been reached.
 
 ### Solution
 
@@ -3099,11 +3086,11 @@ Invoice printing is disabled after license expiration.
 
 ### Question
 
-Why can't I add more than 50 customers?
+Why can't I create more sales?
 
 ### Answer
 
-Expired licenses limit customer capacity.
+Without an active license, a maximum of 50 sales can be created.
 
 ---
 
@@ -3458,11 +3445,11 @@ Search the folder where backups are normally saved.
 ### Possible Causes
 
 * Invalid license key.
-* Expired subscription.
+* Expired license.
 
 ### Solution
 
-Verify the license key and contact the developer if required.
+Verify the license key and contact Torbeon support (support@torbeon.com) if required.
 
 ---
 
@@ -3504,11 +3491,11 @@ Verify brand records or restore backup.
 
 # Customer Problems
 
-## Problem: Customer Cannot Be Added
+## Problem: New Sale Cannot Be Created
 
 ### Cause
 
-Customer limit reached.
+Sales limit reached (no active license).
 
 ### Solution
 
@@ -3550,11 +3537,11 @@ License activation unsuccessful.
 
 ---
 
-## Customer Limit Reached
+## Sales Limit Reached
 
 Meaning:
 
-Maximum customer capacity reached.
+The 50-sale limit for unlicensed copies has been reached.
 
 ---
 
@@ -3735,7 +3722,7 @@ It improves support accuracy for:
 * Product issues
 * Dashboard discrepancies
 * Sales-related problems
-* Customer limitations
+* Sales limitations
 
 ---
 
@@ -3998,15 +3985,13 @@ Supported.
 
 ---
 
-# 34. Developer Information
+# 34. Support Contact
 
-Developer:
+For licenses, renewals and product support, contact Torbeon support:
 
-### Rejjak Ali
-
-Independent Software Developer
-
-Binamate is independently developed and is not affiliated with any company or organization.
+```text
+support@torbeon.com
+```
 
 ---
 
